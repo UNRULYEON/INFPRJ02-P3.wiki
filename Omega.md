@@ -5,7 +5,16 @@ Team Omega
 
 ## Index
 
-1. [Database](#database)
+1. [Subteams](#subteams)
+2. [Database](#database)
+
+## Subteams
+
+| Subteam | Teamleden |
+| :--- | :--- |
+| o-subteam-1 | Amar & Abdukarim |
+| o-subteam-2 | Abdullah & Erik |
+| o-subteam-3 | Erwin & Jordy |
 
 ## Database
 
