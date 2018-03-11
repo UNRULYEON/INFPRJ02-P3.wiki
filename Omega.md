@@ -7,7 +7,7 @@ Team Omega
 
 1. [Subteams](#subteams)
 2. [Database](#database)
-3. [Docs](#mvc-docs)
+3. [ASP.NET](#aspnet)
 4. [Chart.js](#chartjs)
 
 ## Subteams
@@ -37,7 +37,7 @@ Team Omega
 | User | \[VOORNAAM\] |
 | Password | hogeschoolR1 |
 
-## MVC Docs
+## ASP.NET
 
 Use this tutorial if you're using VS Code: [https://docs.microsoft.com/en-us/aspnet/core/tutorials/first-mvc-app-xplat/](https://docs.microsoft.com/en-us/aspnet/core/tutorials/first-mvc-app-xplat/)
 
