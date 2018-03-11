@@ -7,7 +7,8 @@ Team Omega
 
 1. [Subteams](#subteams)
 2. [Database](#database)
-3. [Docs](#docs)
+3. [Docs](#mvc-docs)
+4. [Chart.js](#chartjs)
 
 ## Subteams
 
@@ -36,10 +37,16 @@ Team Omega
 | User | \[VOORNAAM\] |
 | Password | hogeschoolR1 |
 
-## Docs
+## MVC Docs
 
 Use this tutorial if you're using VS Code: [https://docs.microsoft.com/en-us/aspnet/core/tutorials/first-mvc-app-xplat/](https://docs.microsoft.com/en-us/aspnet/core/tutorials/first-mvc-app-xplat/)
 
 * You can skip the controller part, we're using the HomeController.
 * It's also not unnecessary to add a view, the views for all the subteam have already been added to origin/omega.
 
+## Chart.js
+
+We're using Chart.js to visualize the data. PHP is used to access the database and get data. This is an example gist **for getting the data from the database**: [data.php](https://gist.github.com/UNRULYEON/d9a354ae75af0a254474f1a90b4a9bb5). This code returns the data in **json markup**.
+
+* [Chart.js Docs](http://www.chartjs.org/docs/latest/)
+* [How to get data from the database](https://www.dyclassroom.com/chartjs/chartjs-how-to-draw-bar-graph-using-data-from-mysql-table-and-php)
