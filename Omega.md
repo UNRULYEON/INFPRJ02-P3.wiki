@@ -41,5 +41,5 @@ Team Omega
 Use this tutorial if you're using VS Code: [https://docs.microsoft.com/en-us/aspnet/core/tutorials/first-mvc-app-xplat/](https://docs.microsoft.com/en-us/aspnet/core/tutorials/first-mvc-app-xplat/)
 
 * You can skip the controller part, we're using the HomeController.
-* It's also not neccesary to add a view, the views for all the subteam have already been added to origin/omega. The subteam branches are created from that point, so the subteam branches also contain the views.
+* It's also not unnecessary to add a view, the views for all the subteam have already been added to origin/omega. The subteam branches are created from that point, so the subteam branches also contain the views.
 
