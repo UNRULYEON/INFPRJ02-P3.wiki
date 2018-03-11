@@ -9,6 +9,7 @@ Team Omega
 2. [Database](#database)
 3. [ASP.NET](#aspnet)
 4. [Chart.js](#chartjs)
+4. [Bootstrap](#chartjs)
 
 ## Subteams
 
@@ -50,3 +51,7 @@ We're using Chart.js to visualize the data. PHP is used to access the database a
 
 * [Chart.js Docs](http://www.chartjs.org/docs/latest/)
 * [How to get data from the database](https://www.dyclassroom.com/chartjs/chartjs-how-to-draw-bar-graph-using-data-from-mysql-table-and-php)
+
+## Bootstrap
+
+ASP.NET uses [Bootstrap](http://getbootstrap.com/docs/4.0/getting-started/introduction/) as their framework. Use the docs as a reference. **Remember, the style should match the whole application!**
