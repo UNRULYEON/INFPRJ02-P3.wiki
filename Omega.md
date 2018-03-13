@@ -50,8 +50,6 @@ Team Omega
 How to:
 [https://www.hackdeoverheid.nl/ontwijk-de-file-met-ndw-data/](https://www.hackdeoverheid.nl/ontwijk-de-file-met-ndw-data/)
 
-[https://www.hackdeoverheid.nl/ontwijk-de-file-met-ndw-data/ ](https://www.hackdeoverheid.nl/ontwijk-de-file-met-ndw-data/ )
-
 [https://demo-geoservices.rijkswaterstaat.nl/applicaties/wegbeheerders/?zoom=3&lat=490301.85622&lon=162887.57837&layers=0TTB](https://demo-geoservices.rijkswaterstaat.nl/applicaties/wegbeheerders/?zoom=3&lat=490301.85622&lon=162887.57837&layers=0TTB)
 
 [https://data.amsterdam.nl/#?dte=catalogus%2Fapi%2F3%2Faction%2Fpackage_show%3Fid%3D5690ebef-094e-4022-b3d0-7eba92208b10&dtfs=T&dsf=groups::verkeer-infrastructuur&mpb=topografie&mpz=11&mpv=52.3731081:4.8932945](https://data.amsterdam.nl/#?dte=catalogus%2Fapi%2F3%2Faction%2Fpackage_show%3Fid%3D5690ebef-094e-4022-b3d0-7eba92208b10&dtfs=T&dsf=groups::verkeer-infrastructuur&mpb=topografie&mpz=11&mpv=52.3731081:4.8932945)
