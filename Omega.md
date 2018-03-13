@@ -7,9 +7,10 @@ Team Omega
 
 1. [Subteams](#subteams)
 2. [Database](#database)
-3. [ASP.NET](#aspnet)
-4. [Chart.js](#chartjs)
-4. [Bootstrap](#chartjs)
+3. [Datasets](#datasets)
+4. [ASP.NET](#aspnet)
+5. [Chart.js](#chartjs)
+6. [Bootstrap](#chartjs)
 
 ## Subteams
 
@@ -37,6 +38,52 @@ Team Omega
 | IP | 159.65.194.90 |
 | User | \[VOORNAAM\] |
 | Password | hogeschoolR1 |
+
+## Datasets
+
+* Files in Nederland
+
+**NDW (XML)**
+
+[http://opendata.ndw.nu/](http://opendata.ndw.nu/)
+
+How to:
+[https://www.hackdeoverheid.nl/ontwijk-de-file-met-ndw-data/](https://www.hackdeoverheid.nl/ontwijk-de-file-met-ndw-data/)
+
+[https://www.hackdeoverheid.nl/ontwijk-de-file-met-ndw-data/ ](https://www.hackdeoverheid.nl/ontwijk-de-file-met-ndw-data/ )
+
+[https://demo-geoservices.rijkswaterstaat.nl/applicaties/wegbeheerders/?zoom=3&lat=490301.85622&lon=162887.57837&layers=0TTB](https://demo-geoservices.rijkswaterstaat.nl/applicaties/wegbeheerders/?zoom=3&lat=490301.85622&lon=162887.57837&layers=0TTB)
+
+[https://data.amsterdam.nl/#?dte=catalogus%2Fapi%2F3%2Faction%2Fpackage_show%3Fid%3D5690ebef-094e-4022-b3d0-7eba92208b10&dtfs=T&dsf=groups::verkeer-infrastructuur&mpb=topografie&mpz=11&mpv=52.3731081:4.8932945](https://data.amsterdam.nl/#?dte=catalogus%2Fapi%2F3%2Faction%2Fpackage_show%3Fid%3D5690ebef-094e-4022-b3d0-7eba92208b10&dtfs=T&dsf=groups::verkeer-infrastructuur&mpb=topografie&mpz=11&mpv=52.3731081:4.8932945)
+
+* NS Data 
+
+**NS API (API)**
+
+[https://www.ns.nl/reisinformatie/ns-api](https://www.ns.nl/reisinformatie/ns-api)
+
+* Weer
+
+**KNMI dataset (TXT)**
+
+[http://projects.knmi.nl/klimatologie/daggegevens/selectie.cgi](http://projects.knmi.nl/klimatologie/daggegevens/selectie.cgi)
+
+* Werkloosheid
+
+[https://data.overheid.nl/data/dataset/arbeidsdeelname-en-werkloosheid-per-maand-](https://data.overheid.nl/data/dataset/arbeidsdeelname-en-werkloosheid-per-maand-)
+
+* CBS Statline (CSV/JSON)
+
+Voorbeelden van datavisualisaties, uitlegvideo’s voor gebruik van hun data en raw datasets
+CSV/JSON voor eigen implementatie.
+
+[https://opendata.cbs.nl/statline/#/CBS/nl/](https://opendata.cbs.nl/statline/#/CBS/nl/)
+[https://opendata.cbs.nl/statline/portal.html?_la=nl&_catalog=CBS](https://opendata.cbs.nl/statline/portal.html?_la=nl&_catalog=CBS)
+
+* Maatwerk en Microdata CBS
+
+[https://www.cbs.nl/nl-nl/onze-diensten/maatwerk-en-microdata](https://www.cbs.nl/nl-nl/onze-diensten/maatwerk-en-microdata)
+
 
 ## ASP.NET
 
