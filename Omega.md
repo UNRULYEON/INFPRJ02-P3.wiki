@@ -35,9 +35,31 @@ Team Omega
 | DataGrip | |
 | :--- | :--- |
 | Driver | MySQL |
-| IP | 159.65.194.90 |
+| Host | 159.65.194.90 |
+| Port | 3306 |
+| Database | 159.65.194.90 |
 | User | \[VOORNAAM\] |
 | Password | hogeschoolR1 |
+
+### Tables
+
+* **knmi**
+
+| Tables | |
+| :--- | :--- |
+| YYYYMMDD | Date, Primary Key|
+| Gem_Temp | Average temperature of the day in _°C_ |
+| Duur_Neer | Total duration of precipitation in _minutes?_ |
+| Tot_Neer| Total precipitation of the day in _mm?_ |
+
+* **file**
+
+**THIS DATA HAS BEEN RANDOMLY GENERATED**
+
+| Tables | |
+| :--- | :--- |
+| Datum| Date, Primary Key|
+| Gemiddelde| Total _minutes_ of traffic jam of the average in The Netherlands |
 
 ## Datasets
 
