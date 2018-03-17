@@ -49,6 +49,7 @@ Team Omega
 | :--- | :--- |
 | YYYYMMDD | Date, _**Primary Key**_|
 | Gem_Temp | Average temperature of the day in _°C_ |
+| Min_Temp| Minimum temperature of the day in _°C_ |
 | Duur_Neer | Total duration of precipitation in _minutes?_ |
 | Tot_Neer| Total precipitation of the day in _mm?_ |
 
