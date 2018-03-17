@@ -45,9 +45,9 @@ Team Omega
 
 * **knmi**
 
-| Tables | |
+| Columns | |
 | :--- | :--- |
-| YYYYMMDD | Date, Primary Key|
+| YYYYMMDD | Date, _**Primary Key**_|
 | Gem_Temp | Average temperature of the day in _°C_ |
 | Duur_Neer | Total duration of precipitation in _minutes?_ |
 | Tot_Neer| Total precipitation of the day in _mm?_ |
@@ -56,9 +56,9 @@ Team Omega
 
 **THIS DATA HAS BEEN RANDOMLY GENERATED**
 
-| Tables | |
+| Columns | |
 | :--- | :--- |
-| Datum| Date, Primary Key|
+| Datum| Date, _**Primary Key**_|
 | Gemiddelde| Total _minutes_ of traffic jam of the average in The Netherlands |
 
 ## Datasets
