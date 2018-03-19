@@ -115,7 +115,7 @@ Use this tutorial if you're using VS Code: [https://docs.microsoft.com/en-us/asp
 
 We use the package [EF Core](https://docs.microsoft.com/en-us/ef/core/) for the connection to the database. **The package has already been added.** 
 
-* [Here](https://docs.microsoft.com/en-us/aspnet/core/data/ef-mvc/intro#add-code-to-initialize-the-database-with-test-data) you'll find a tutorial to get started with the EF Core.
+* [Here](https://docs.microsoft.com/en-us/aspnet/core/data/ef-mvc/intro) you'll find a tutorial to get started with the EF Core.
 * [Here](https://docs.microsoft.com/en-us/ef/core/modeling/) you'll find information about creating models for the EF Core.
 
 ## Chart.js
