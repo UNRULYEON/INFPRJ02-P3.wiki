@@ -113,6 +113,11 @@ Use this tutorial if you're using VS Code: [https://docs.microsoft.com/en-us/asp
 * You can skip the controller part, we're using the HomeController.
 * It's also not unnecessary to add a view, the views for all the subteam have already been added to origin/omega.
 
+We use the package [EF Core](https://docs.microsoft.com/en-us/ef/core/) for the connection to the database. **The package has already been added.** 
+
+* [Here](https://docs.microsoft.com/en-us/aspnet/core/data/ef-mvc/intro#add-code-to-initialize-the-database-with-test-data) you'll find a tutorial to get started with the EF Core.
+* [Here](https://docs.microsoft.com/en-us/ef/core/modeling/) you'll find information about creating models for the EF Core.
+
 ## Chart.js
 
 We're using Chart.js to visualize the data. PHP is used to access the database and get data. This is an example gist **for getting the data from the database**: [data.php](https://gist.github.com/UNRULYEON/d9a354ae75af0a254474f1a90b4a9bb5). This code returns the data in **json markup**.
