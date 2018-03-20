@@ -96,3 +96,4 @@ Use this tutorial if you're using VS Code: [https://docs.microsoft.com/en-us/asp
 We're using Chart.js to visualize the data. The data is given to chartjs with an array.
 
 * [Chart.js Docs](http://www.chartjs.org/docs/latest/)
+* [Example charts](http://tobiasahlin.com/blog/chartjs-charts-to-get-you-started/)
