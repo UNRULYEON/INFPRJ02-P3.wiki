@@ -3,14 +3,13 @@ Team Omega
 
 ---
 
-## Index
+## Contents
 
 1. [Subteams](#subteams)
 2. [Database](#database)
 3. [Datasets](#datasets)
 4. [ASP.NET](#aspnet)
 5. [Chart.js](#chartjs)
-6. [Bootstrap](#chartjs)
 
 ## Subteams
 
